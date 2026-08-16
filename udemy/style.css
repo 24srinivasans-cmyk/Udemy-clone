@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Gabarito', sans-serif;
+}
+
+.navbar {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    gap: 20px;
+}
+
+.navbar__s1__title {
+    color: #A435F0;
+}
+
+.navbar__s2 {
+    padding: 10px;
+    border: solid 2px #ccc;
+    border-radius: 30px;
+    width: 60%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.navbar__s2 input {
+    border: none;
+    font-size: 16px;
+    width: 100%;
+    align-items: center;
+}
+
+.navbar__s2 input:focus {
+    outline: none;
+}
+
+.navbar__s3 {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+}
+
+.categ {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    justify-content: space-around;
+    border-bottom: 1px solid black;
+}
+
+.categ p {
+    background-color: #A435F0;
+    color: gainsboro;
+    padding: 7px;
+    border-radius: 30px;
+
+}
+
+.sale-image img {
+    width: 100%;
+}
+
+.recommended {
+    padding: 10pxs;
+}
+
+.course__card {
+    width: 300px;
+}
+
+.course__card img {
+    width: 100%;
+    height: 60%;
+}
+
+.recommended__container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20;
+}
+
+.topic {
+    padding: 10px;
+}
+
+.topic__container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.topic__container p {
+    border: solid gray 2px;
+    border-radius: 30px;
+    padding: 10px;
+    flex-grow: 1;
+    flex-basis: 25%;
+
+}
+.popular{
+    padding: 10px;
+}
+.popular__container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.footer{
+    padding: 20px;
+    background-color: black;
+    color: white;
+    border-radius: 13px;
+    border-top: solid gray 2px;
+}
+.footer p{
+    margin: 20px;
+}
+.footer__one{
+    display: flex;
+    gap: 10px;
+}
+
+.footer__two{
+    display: flex;
+    justify-content: space-between;
+}
